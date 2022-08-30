@@ -22,3 +22,14 @@
 - Registered and logged in users can edit their comments on Posts
 - Registered logged in users can delete their comments on Posts
 - Guest users cannot edit, create or delete comments
+
+
+
+# Other functions
+## Search
+Search for a location/position by their name and address
+Filter the result with distance range and rating on the search results page
+
+## API for Maps
+The map displays all of the locations that fit the search parameters while browsing the search results page.
+When a user is on a location/post information page, they may click on a "Get Directions" button to be taken to a page with a huge Google map where they can input their starting point.
