@@ -17,4 +17,4 @@
 ![image](https://res.cloudinary.com/hansenguo/image/upload/v1661877294/Hikinglp/6_xigkex.png)
 
 # 404
-![image]()
+![image](https://res.cloudinary.com/hansenguo/image/upload/v1661877293/Hikinglp/7_xtpozc.png)
