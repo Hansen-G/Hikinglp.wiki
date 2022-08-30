@@ -10,26 +10,39 @@
 - Guest users are able to log in as a demo user to test site functionality
 
 # Posts - full CRUD
-- All users can see other users Posts
-- Registered and logged in users can create Posts
-- Registered logged in users can edit their Posts
-- Registered logged in users can delete their Posts
-- Guest users cannot edit, create or delete Posts
+- R: All users can see other users Posts
+- C: Registered and logged in users can create Posts
+- E: Registered logged in users can edit their Posts
+- D: Registered logged in users can delete their Posts
+- R: Guest users cannot edit, create or delete Posts
 
 # Comments - full CRUD
-- All users can see other user comments
-- Registered and logged in users can create comments under Posts
-- Registered and logged in users can edit their comments on Posts
-- Registered logged in users can delete their comments on Posts
-- Guest users cannot edit, create or delete comments
+- R: All users can see other user comments
+- C: Registered and logged in users can create comments under Posts
+- E: Registered and logged in users can edit their comments on Posts
+- D: Registered logged in users can delete their comments on Posts
+- R: Guest users cannot edit, create or delete comments
 
+# Albums - full CRUD
+- R: All users can see other users' public albums
+- C: Registered and logged-in users can create albums
+- E: Registered and logged-in users can edit their albums
+- D: Registered logged-in users can delete their albums
+- R: Guest users cannot edit, create or delete albums
 
+# Following - Partial CRD
+R: Registered and logged-in users can see the users to whom I follow and find people to or follow if I don't have any people to follow
+C: Registered and logged-in users can follow other users to see their Posts in my feed
+D: Registered and logged-in users can unfollow users to not see their Posts in my feed
 
 # Other functions
 ## Search
-Search for a location/position by their name and address
-Filter the result with distance range and rating on the search results page
+- Search for a location/position by their name and address
+- Filter the result with distance range and rating on the search results page
 
 ## API for Maps
-The map displays all of the locations that fit the search parameters while browsing the search results page.
-When a user is on a location/post information page, they may click on a "Get Directions" button to be taken to a page with a huge Google map where they can input their starting point.
+- The map displays all of the locations that fit the search parameters while browsing the search results page.
+- When a user is on a location/post information page, they may click on a "Get Directions" button to be taken to a page with a huge Google map where they can input their starting point.
+
+## Talking
+- Chat with virtual assistants on Hikinglp to get Hiking related advice
